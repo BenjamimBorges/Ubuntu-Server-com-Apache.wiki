@@ -1,2 +1,3 @@
 Bem vindo ao projeto Ubuntu-Server com Apache
-![tela_inicial](https://user-images.githubusercontent.com/61894277/225778473-43b2bc50-740f-4967-89a1-9e68ee56f97a.png)
+
+![tela_inicial](https://user-images.githubusercontent.com/61894277/225778719-2505754b-9376-44b2-b732-b70c1943c0b2.png)
