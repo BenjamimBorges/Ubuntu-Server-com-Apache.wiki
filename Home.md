@@ -4,4 +4,5 @@
 
 ## Aqui você verá como criar, configurar e hospedar seu próprio servidor.
 ----------------------------------------------------------------------------------------------------------------------
-### projeto do IFMA, 
+### wiki professor [Paulo Henrique Sousa Barbosa](https://github.com/agenteph) que leciona a disciplina de Sistemas Operacionais do curso de Ciência da Computação do Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - Campus Imperatriz (IFMA).
+### Projeto feito pelo o discente do 7º período [Benjamim Alves da Silva Borges](https://github.com/BenjamimBorges)
