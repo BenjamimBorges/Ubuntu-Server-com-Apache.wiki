@@ -1,0 +1,1 @@
+instalando ping, e pacotes uteis 
