@@ -11,5 +11,3 @@ essa wiki tem como proposito apresentar as etapas da criação e configuração 
 Projeto feito pelo o discente do 7º período [Benjamim Alves da Silva Borges](https://github.com/BenjamimBorges)
 
 ----------------------------------------------------------------------------------------------------------------------
-
-[Instalação do Ubuntu Server](https://github.com/BenjamimBorges/Ubuntu-Server-com-Apache/wiki/1.-Instalando&Configurando-Ubuntu-Server#o-passo-a-passo-a-seguir-serve-para-instala%C3%A7%C3%A3o-em-maquina-virtual-ou-em-disco-o-%C3%BAnico-item-requerido-%C3%A9-a-iso-do-sistema-ubuntu-server)
