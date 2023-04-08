@@ -11,3 +11,7 @@ essa wiki tem como proposito apresentar as etapas da criação e configuração 
 Projeto feito pelo o discente do 7º período [Benjamim Alves da Silva Borges](https://github.com/BenjamimBorges)
 
 ----------------------------------------------------------------------------------------------------------------------
+Aplicativos utilizados:
+1. [Ubuntu-Server](https://ubuntu.com/download/server)
+2. [Oracle VM Virtual-Box](https://www.virtualbox.org/)
+
