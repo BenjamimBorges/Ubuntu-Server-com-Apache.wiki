@@ -1,0 +1,1 @@
+simbora né fazer o que?
