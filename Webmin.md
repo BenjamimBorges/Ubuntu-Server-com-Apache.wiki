@@ -23,10 +23,15 @@ para acessar digite seu ip e a porta 10000: `ip_seervidor:10000`
 Essa é a página inicial onde vemos o Dashboard, nela temos:
 
 > Nome do host do sistema
+
 > Sistema operacional	
+
 > Kernel e CPU	
+
 > Informações do processador
+
 > Tempo de atividade do sistema	
+
 > Processos em execução	
 
 ![](https://github.com/BenjamimBorges/Ubuntu-Server-com-Apache/blob/main/public/images/webmin1.png)
